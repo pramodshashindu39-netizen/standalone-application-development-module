@@ -1,0 +1,10 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+build/
+target/
+
+# OS generated files
+.DS_Store
+Thumbs.db
